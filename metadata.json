@@ -1,0 +1,6 @@
+{
+  "name": "German Noun Gender Flashcards",
+  "description": "An interactive, fully editable learning application featuring German noun endings categorized and colored by gender (masculine, feminine, neutral, plural) with study and quiz modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
